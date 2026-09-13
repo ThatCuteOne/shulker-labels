@@ -10,7 +10,7 @@ import zipfile
 import aiofiles
 import aiohttp
 
-snapshot_building = False
+snapshot_building = True
 
 colors =[
     "black",
